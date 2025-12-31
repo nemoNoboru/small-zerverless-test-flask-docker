@@ -5,9 +5,8 @@ metadata:
   namespace: example
 spec:
   source:
-    repoURL: https://github.com/nemoNoboru/zerverless
+    repoURL: https://github.com/nemoNoboru/small-zerverless-test-flask-docker
     branch: main
-    subdir: example
   
   functions:
     # Flask app as Docker deployment
